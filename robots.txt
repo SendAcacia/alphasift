@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sendacacia.github.io/alphasift/sitemap.xml
