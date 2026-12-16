@@ -3,12 +3,12 @@
   "object": "DailyReport",
   "trade_date": "2026-12-15",
   "pack_trade_date": "2026-12-15",
-  "expected_trade_date": "2026-12-15",
-  "pack_is_stale": false,
-  "stale_reason": null,
+  "expected_trade_date": "2026-12-16",
+  "pack_is_stale": true,
+  "stale_reason": "pack_trade_date=2026-12-15 < expected_trade_date=2026-12-16",
   "detail_url": "",
   "market": "cn",
-  "generated_at": "2026-12-15T08:04:19.012654+00:00",
+  "generated_at": "2026-12-16T04:52:23.491561+00:00",
   "usage_policy": "cn_only_regime_slice_only",
   "strategy_display_names": {
     "balanced_alpha": "均衡多因子",
@@ -21,7 +21,7 @@
     "oversold_reversal": "超跌反转",
     "quality_value": "稳健价值",
     "shrink_pullback": "缩量回踩",
-    "us_momentum_quality": "美股趋势质量",
+    "us_momentum_quality": "US Momentum Quality",
     "volume_breakout": "放量突破"
   },
   "strategy_track_stats": {},
@@ -8178,6 +8178,224 @@
     "checked_count": 20,
     "flagged_count": 0,
     "by_code": {
+      "603345": {
+        "code": "603345",
+        "name": "安井食品",
+        "negative_event_flags": [],
+        "announcement_categories": [],
+        "announcement_summary": "2026-12-15 安井食品2027年度“提质增效重回报”2.0行动方案公告 | 2026-12-15 安井食品第六届董事会第六次会议决议公告 | 2026-12-15 Anjoy Foods Group Co., Ltd. 2027 Corporate Value and Return Enhancement Action Plan 2.0",
+        "matched_announcement": "安井食品2027年度“提质增效重回报”2.0行动方案公告",
+        "announcement_date": "2026-12-15",
+        "days_ago": 0,
+        "recency": "recent",
+        "consensus_count": 3
+      },
+      "000999": {
+        "code": "000999",
+        "name": "华润三九",
+        "negative_event_flags": [],
+        "announcement_categories": [],
+        "announcement_summary": "2026-12-08 关于子公司获得药品注册证书的公告 | 2026-11-21 关于参加2026年度深圳辖区上市公司投资者网上集体接待日的公告",
+        "matched_announcement": "关于子公司获得药品注册证书的公告",
+        "announcement_date": "2026-12-08",
+        "days_ago": 7,
+        "recency": "recent",
+        "consensus_count": 2
+      },
+      "300223": {
+        "code": "300223",
+        "name": "君正股份",
+        "negative_event_flags": [],
+        "announcement_categories": [],
+        "announcement_summary": "2026-12-10 16:36:07 关于使用部分闲置自有资金购买理财产品的公告 | 2026-12-10 16:36:07 第六届董事会第十七次会议决议公告 | 2026-12-10 16:36:07 国泰海通证券股份有限公司关于北京君正集成电路股份有限公司使用部分闲置募集资金进行现金管理的核查意见",
+        "matched_announcement": "关于使用部分闲置自有资金购买理财产品的公告",
+        "announcement_date": "2026-12-10",
+        "days_ago": 5,
+        "recency": "recent",
+        "consensus_count": 1
+      },
+      "000001": {
+        "code": "000001",
+        "name": "平安银行",
+        "negative_event_flags": [],
+        "announcement_categories": [],
+        "announcement_summary": "2026-12-15 投资者活动关系记录表 | 2026-11-18 关于2026年二级资本债券（债券通）发行完毕的公告",
+        "matched_announcement": "投资者活动关系记录表",
+        "announcement_date": "2026-12-15",
+        "days_ago": 0,
+        "recency": "recent",
+        "consensus_count": 1
+      },
+      "688608": {
+        "code": "688608",
+        "name": "恒玄科技",
+        "negative_event_flags": [],
+        "announcement_categories": [],
+        "announcement_summary": "2026-12-09 关于持股5%以上股东权益变动触及5%刻度的提示性公告 | 2026-12-09 恒玄科技（上海）股份有限公司简式权益变动报告书 | 2026-12-03 2023年限制性股票激励计划首次授予部分第三个归属期归属结果暨股份上市的公告",
+        "matched_announcement": "关于持股5%以上股东权益变动触及5%刻度的提示性公告",
+        "announcement_date": "2026-12-09",
+        "days_ago": 6,
+        "recency": "recent",
+        "consensus_count": 1
+      },
+      "601997": {
+        "code": "601997",
+        "name": "贵阳银行",
+        "negative_event_flags": [],
+        "announcement_categories": [
+          "诉讼担保"
+        ],
+        "announcement_summary": "2026-12-10 贵阳银行股份有限公司第六届董事会2026年度第六次临时会议决议公告 | 2026-12-03 贵阳银行股份有限公司第六届董事会2026年度第五次临时会议决议公告 | 2026-12-03 贵阳银行股份有限公司关于股东股份质押展期的公告",
+        "matched_announcement": "贵阳银行股份有限公司第六届董事会2026年度第六次临时会议决议公告",
+        "announcement_date": "2026-12-10",
+        "days_ago": 5,
+        "recency": "recent",
+        "consensus_count": 1
+      },
+      "600312": {
+        "code": "600312",
+        "name": "平高电气",
+        "negative_event_flags": [],
+        "announcement_categories": [],
+        "announcement_summary": "2026-12-05 河南平高电气股份有限公司2026年第二次临时股东会会议资料 | 2026-12-05 河南平高电气股份有限公司关于调整2026年度日常关联交易预计额度及预计2027年度日常关联交易额度的公告 | 2026-12-05 河南平高电气股份有限公司关于公司控股股东提请延期履行避免同业竞争承诺的公告",
+        "matched_announcement": "河南平高电气股份有限公司2026年第二次临时股东会会议资料",
+        "announcement_date": "2026-12-05",
+        "days_ago": 10,
+        "recency": "mid",
+        "consensus_count": 1
+      },
+      "603179": {
+        "code": "603179",
+        "name": "新泉股份",
+        "negative_event_flags": [],
+        "announcement_categories": [
+          "业绩"
+        ],
+        "announcement_summary": "2026-12-03 江苏新泉汽车饰件股份有限公司关于2026年第三季度业绩说明会召开情况的公告",
+        "matched_announcement": "江苏新泉汽车饰件股份有限公司关于2026年第三季度业绩说明会召开情况的公告",
+        "announcement_date": "2026-12-03",
+        "days_ago": 12,
+        "recency": "mid",
+        "consensus_count": 1
+      },
+      "000417": {
+        "code": "000417",
+        "name": "合百集团",
+        "negative_event_flags": [],
+        "announcement_categories": [],
+        "announcement_summary": "2026-12-15 关于子公司对外投资的进展公告 | 2026-12-05 第十届董事会第十六次临时会议决议公告 | 2026-12-05 关于子公司对外投资的公告",
+        "matched_announcement": "关于子公司对外投资的进展公告",
+        "announcement_date": "2026-12-15",
+        "days_ago": 0,
+        "recency": "recent",
+        "consensus_count": 1
+      },
+      "600901": {
+        "code": "600901",
+        "name": "江苏金租",
+        "negative_event_flags": [],
+        "announcement_categories": [
+          "诉讼担保"
+        ],
+        "announcement_summary": "2026-12-15 江苏金租：关于为项目公司提供担保的公告 | 2026-12-04 江苏金租：2026年半年度权益分派实施公告 | 2026-11-28 江苏金租：关于为项目公司提供担保的公告",
+        "matched_announcement": "江苏金租：关于为项目公司提供担保的公告",
+        "announcement_date": "2026-12-15",
+        "days_ago": 0,
+        "recency": "recent",
+        "consensus_count": 1
+      },
+      "601916": {
+        "code": "601916",
+        "name": "浙商银行",
+        "negative_event_flags": [],
+        "announcement_categories": [],
+        "announcement_summary": "2026-12-01 浙商银行股份有限公司关于独立董事任职期满离任的公告 | 2026-11-28 浙商银行股份有限公司关于对2021年无固定期限资本债券行使赎回选择权的公告 | 2026-11-26 浙商银行股份有限公司关于对控股子公司增资获得批准的公告",
+        "matched_announcement": "浙商银行股份有限公司关于独立董事任职期满离任的公告",
+        "announcement_date": "2026-12-01",
+        "days_ago": 14,
+        "recency": "mid",
+        "consensus_count": 1
+      },
+      "300249": {
+        "code": "300249",
+        "name": "依米康",
+        "negative_event_flags": [],
+        "announcement_categories": [
+          "诉讼担保"
+        ],
+        "announcement_summary": "2026-12-12 关于控股股东部分股份解除质押的公告 | 2026-12-11 申万宏源证券承销保荐有限责任公司关于依米康科技集团股份有限公司向特定对象发行股票解除限售并上市流通的核查意见 | 2026-12-11 关于向特定对象发行股票解除限售并上市流通的提示性公告",
+        "matched_announcement": "关于控股股东部分股份解除质押的公告",
+        "announcement_date": "2026-12-12",
+        "days_ago": 3,
+        "recency": "recent",
+        "consensus_count": 1
+      },
+      "300438": {
+        "code": "300438",
+        "name": "鹏辉能源",
+        "negative_event_flags": [],
+        "announcement_categories": [
+          "回购增持"
+        ],
+        "announcement_summary": "2026-12-15 16:10:27 关于首次回购公司股份的公告 | 2026-12-14 18:26:11 北京市中伦（深圳）律师事务所关于广州鹏辉能源科技股份有限公司2026年第四次临时股东会决议的法律意见书 | 2026-12-14 18:24:27 2026年第四次临时股东会决议公告",
+        "matched_announcement": "关于首次回购公司股份的公告",
+        "announcement_date": "2026-12-15",
+        "days_ago": 0,
+        "recency": "recent",
+        "consensus_count": 1
+      },
+      "601668": {
+        "code": "601668",
+        "name": "中国建筑",
+        "negative_event_flags": [],
+        "announcement_categories": [
+          "重大合同"
+        ],
+        "announcement_summary": "2026-12-10 中国建筑2026年第二次临时股东会会议资料 | 2026-12-09 中国建筑关于G0424北京至武汉高速公路保定清苑至邯郸魏县（冀豫界）段项目特许经营者中标公告 | 2026-11-28 中国建筑关于中建财务有限公司与中国建筑集团有限公司续签《金融服务框架协议》暨日常关联交易公告",
+        "matched_announcement": "中国建筑2026年第二次临时股东会会议资料",
+        "announcement_date": "2026-12-10",
+        "days_ago": 5,
+        "recency": "recent",
+        "consensus_count": 1
+      },
+      "002281": {
+        "code": "002281",
+        "name": "光迅科技",
+        "negative_event_flags": [],
+        "announcement_categories": [],
+        "announcement_summary": "2026-12-16 武汉光迅科技股份有限公司关于2022年限制性股票激励计划暂缓授予的限制性股票第二个解除限售期解除限售股份上市流通的提示性公告 | 2026-12-15 北京市嘉源律师事务所关于武汉光迅科技股份有限公司2026年第三次临时股东会的法律意见书 | 2026-12-15 武汉光迅科技股份有限公司2026年第三次临时股东会决议公告",
+        "matched_announcement": "武汉光迅科技股份有限公司关于2022年限制性股票激励计划暂缓授予的限制性股票第二个解除限售期解除限售股份上市流通的提示性公告",
+        "announcement_date": "2026-12-16",
+        "days_ago": 0,
+        "recency": "recent",
+        "consensus_count": 1
+      },
+      "601117": {
+        "code": "601117",
+        "name": "中国化学",
+        "negative_event_flags": [],
+        "announcement_categories": [],
+        "announcement_summary": "2026-12-05 中国化学关于召开2026年第一次临时股东会的通知 | 2026-11-25 中国化学关于经营情况简报的公告（2026年1-10月） | 2026-11-06 中国化学关于2022年限制性股票激励计划第三个解除限售期解除限售股份上市流通的提示性公告",
+        "matched_announcement": "中国化学关于召开2026年第一次临时股东会的通知",
+        "announcement_date": "2026-12-05",
+        "days_ago": 10,
+        "recency": "mid",
+        "consensus_count": 1
+      },
+      "002352": {
+        "code": "002352",
+        "name": "顺丰控股",
+        "negative_event_flags": [],
+        "announcement_categories": [
+          "诉讼担保"
+        ],
+        "announcement_summary": "2026-12-16 关于控股股东部分A股股份解除质押的公告 | 2026-12-12 公司章程（2026年12月) | 2026-12-12 上海澄明则正律师事务所关于顺丰控股股份有限公司2026年第一次临时股东会的法律意见书",
+        "matched_announcement": "关于控股股东部分A股股份解除质押的公告",
+        "announcement_date": "2026-12-16",
+        "days_ago": 0,
+        "recency": "recent",
+        "consensus_count": 1
+      },
       "603883": {
         "code": "603883",
         "name": "老百姓",
@@ -8191,74 +8409,66 @@
         "days_ago": 0,
         "recency": "recent",
         "consensus_count": 1
+      },
+      "002081": {
+        "code": "002081",
+        "name": "金螳螂",
+        "negative_event_flags": [],
+        "announcement_categories": [],
+        "announcement_summary": "2026-12-16 关于向苏州金螳螂公益慈善基金会捐赠暨关联交易的公告 | 2026-12-10 关于荣获多项中国建设工程鲁班奖的公告 | 2026-12-05 关于子公司被移出失信被执行人名单的公告",
+        "matched_announcement": "关于向苏州金螳螂公益慈善基金会捐赠暨关联交易的公告",
+        "announcement_date": "2026-12-16",
+        "days_ago": 0,
+        "recency": "recent",
+        "consensus_count": 1
       }
     },
     "flagged_items": [],
-    "errors": [
-      "603345 announcement: Expecting value: line 1 column 1 (char 0)",
-      "000999 announcement: Expecting value: line 1 column 1 (char 0)",
-      "300223 announcement: Expecting value: line 1 column 1 (char 0)",
-      "000001 announcement: Expecting value: line 1 column 1 (char 0)",
-      "688608 announcement: Expecting value: line 1 column 1 (char 0)",
-      "601997 announcement: Expecting value: line 1 column 1 (char 0)",
-      "600312 announcement: Expecting value: line 1 column 1 (char 0)",
-      "603179 announcement: Expecting value: line 1 column 1 (char 0)",
-      "000417 announcement: Expecting value: line 1 column 1 (char 0)",
-      "600901 announcement: Expecting value: line 1 column 1 (char 0)",
-      "601916 announcement: Expecting value: line 1 column 1 (char 0)",
-      "300249 announcement: Expecting value: line 1 column 1 (char 0)",
-      "300438 announcement: Expecting value: line 1 column 1 (char 0)",
-      "601668 announcement: Expecting value: line 1 column 1 (char 0)",
-      "002281 announcement: Expecting value: line 1 column 1 (char 0)",
-      "601117 announcement: Expecting value: line 1 column 1 (char 0)",
-      "002352 announcement: Expecting value: line 1 column 1 (char 0)",
-      "002081 announcement: Expecting value: line 1 column 1 (char 0)",
-      "002027 announcement: Expecting value: line 1 column 1 (char 0)"
-    ]
+    "errors": []
   },
   "market_news": {
     "items": [
       {
-        "title": "双成药业：获准受托生产注射用乙磷康替唑胺钠",
-        "summary": "【双成药业：获准受托生产注射用乙磷康替唑胺钠】双成药业(002693.SZ)公告称，公司近日取得海南省药品监督管理局颁发的变更后《药品生产许可证》，同意接受上海盟科药业委托生产注射用乙磷康替唑胺钠(规格1.0g)，生产地址为海口市秀英区兴国路16号冻干粉针剂三车间生产线。",
-        "published_at": "12-15 15:54",
+        "title": "美媒：黄仁勋将亮相CES 2027 复职后拟重返全球科技展会舞台",
+        "summary": "【美媒：黄仁勋将亮相CES 2027 复职后拟重返全球科技展会舞台】北京时间12月16日，据美国科技媒体The Information报道，知情人士透露，英伟达CEO黄仁勋计划于明年1月以“特邀嘉宾”身份出席在美国拉斯维加斯举行的国际消费电子展（CES 2027），向与会者及分…",
+        "published_at": "12-16 12:45",
         "source": "东方财富7x24",
         "category": "市场要闻"
       },
       {
-        "title": "强瑞技术等成立科技新公司 含工业机器人业务",
-        "summary": "【强瑞技术等成立科技新公司 含工业机器人业务】企查查APP显示，近日，深圳市强瑞中凯科技有限公司成立，经营范围包含：金属制日用品制造；金属制品销售；工业机器人销售；电力电子元器件销售等。企查查股权穿透显示，该公司由强瑞技术等共同持股。",
-        "published_at": "12-15 15:53",
-        "source": "东方财富7x24",
-        "category": "板块产业"
-      },
-      {
-        "title": "10年车龄养护数据出炉：特斯拉最省钱 马斯克称新车型费用更低",
-        "summary": "【10年车龄养护数据出炉：特斯拉最省钱 马斯克称新车型费用更低】全球首富埃隆 · 马斯克（Elon Musk）昨日（12 月 14 日）在 X 平台转发推文，回应“10 年车龄养护成本特斯拉最省钱”，称该数据还包含早期的 Model S 和 Model X 车型，实际养护成本会…",
-        "published_at": "12-15 15:49",
+        "title": "加州之后纽约再出手 英伟达面临第二起重大州级调查",
+        "summary": "【加州之后纽约再出手 英伟达面临第二起重大州级调查】12月16日知情人士透露，纽约州总检察长利蒂希娅·詹姆斯正在调查英伟达（NVDA.US）董事会及公司高层对黄仁勋婚外情的知情程度，以及黄仁勋与客户的业务往来。詹姆斯办公室的调查人员上个月已向英伟达发出传票，这是此次风波以来英伟…",
+        "published_at": "12-16 12:43",
         "source": "东方财富7x24",
         "category": "市场要闻"
       },
       {
-        "title": "白云机场：11月旅客吞吐量同比增长5.89%",
-        "summary": "【白云机场：11月旅客吞吐量同比增长5.89%】白云机场(600004)12月15日公告，2026年11月旅客吞吐量775.4万人次，同比增长5.89%；货邮吞吐量22.74万吨，同比增长4.84%。",
-        "published_at": "12-15 15:49",
+        "title": "天孚通信投资成立光互连科技公司",
+        "summary": "【天孚通信投资成立光互连科技公司】企查查APP显示，近日，丰城天孚光互连科技有限公司成立，经营范围包含：光电子器件制造，光电子器件销售，电子元器件制造，电子元器件零售等。企查查股权穿透显示，该公司由天孚通信间接全资持股。",
+        "published_at": "12-16 12:38",
         "source": "东方财富7x24",
         "category": "市场要闻"
       },
       {
-        "title": "英国竞争监管机构要求Meta向第三方AI助手开放WhatsApp",
-        "summary": "【英国竞争监管机构要求Meta向第三方AI助手开放WhatsApp】当地时间12月14日，英国竞争与市场管理局（CMA）要求Meta在调查期间允许第三方AI助手和智能代理继续通过WhatsApp向英国用户提供服务。CMA认为，Meta可能利用其市场支配地位限制竞争对手接入Wha…",
-        "published_at": "12-15 15:47",
+        "title": "晶泰科技与韩国制药企业JW达成五年战略合作",
+        "summary": "【晶泰科技与韩国制药企业JW达成五年战略合作】晶泰科技宣布与韩国头部制药集团控股平台JW达成五年战略合作，双方将携手推进晶泰控股AI驱动的自主实验室平台在韩国市场的本地化推广与商业化应用，覆盖生物医药、化工材料等多元研发场景。",
+        "published_at": "12-16 12:36",
         "source": "东方财富7x24",
         "category": "板块产业"
       },
       {
-        "title": "统一股份：液冷产品在超充等场景已有商业化订单 目前在公司整体业务中占比很小",
-        "summary": "【统一股份：液冷产品在超充等场景已有商业化订单 目前在公司整体业务中占比很小】统一股份12月15日在互动平台表示，液冷业务是公司战略发展方向，液冷产品在超充、储能、新能源车等场景已有商业化订单，目前在公司整体业务中占比很小。公司将持续依托流体研发能力，推进液冷产品迭代与市场落地。",
-        "published_at": "12-15 15:42",
+        "title": "首开股份、富力地产成立商业运营管理公司",
+        "summary": "【首开股份、富力地产成立商业运营管理公司】企查查APP显示，近日，北京安顺恒和商业运营管理有限公司成立，法定代表人为吴振，注册资本为1000万元，经营范围包含：企业管理；非居住房地产租赁；物业管理；工程管理服务；住宅水电安装维护服务；家具安装和维修服务等。企查查股权穿透显示，该…",
+        "published_at": "12-16 12:36",
         "source": "东方财富7x24",
-        "category": "板块产业"
+        "category": "市场要闻"
+      },
+      {
+        "title": "微信上线“声音清晰度增强”功能",
+        "summary": "【微信上线“声音清晰度增强”功能】记者获悉，微信新版本上线“声音清晰度增强”功能。该功能通过智能算法对听障用户难以听清的频率进行自动增强，从而在语音消息、音视频通话等场景，为听障人群及有需要的用户提供“助听”服务。",
+        "published_at": "12-16 12:35",
+        "source": "东方财富7x24",
+        "category": "市场要闻"
       }
     ],
     "sources": [
@@ -8266,6 +8476,16 @@
       "同花顺快讯"
     ],
     "candidate_news": {
+      "603345": [
+        {
+          "title": "时代财经 安井食品（603345.SH）脱水研报：前三季度营收净利双位数增长，降费对冲托底利润，鱼糜提价传导效果待验证",
+          "published_at": "11-07"
+        },
+        {
+          "title": "证券时报网 预制菜概念涨2.01%，主力资金净流入这些股",
+          "published_at": "12-11"
+        }
+      ],
       "000999": [
         {
           "title": "证券时报网 强势股追踪 主力资金连续5日净流入112股",
@@ -8310,25 +8530,7 @@
     "errors": []
   },
   "degradation": [
-    "Announcement screening: 603345 announcement: Expecting value: line 1 column 1 (char 0)",
-    "Announcement screening: 000999 announcement: Expecting value: line 1 column 1 (char 0)",
-    "Announcement screening: 300223 announcement: Expecting value: line 1 column 1 (char 0)",
-    "Announcement screening: 000001 announcement: Expecting value: line 1 column 1 (char 0)",
-    "Announcement screening: 688608 announcement: Expecting value: line 1 column 1 (char 0)",
-    "Announcement screening: 601997 announcement: Expecting value: line 1 column 1 (char 0)",
-    "Announcement screening: 600312 announcement: Expecting value: line 1 column 1 (char 0)",
-    "Announcement screening: 603179 announcement: Expecting value: line 1 column 1 (char 0)",
-    "Announcement screening: 000417 announcement: Expecting value: line 1 column 1 (char 0)",
-    "Announcement screening: 600901 announcement: Expecting value: line 1 column 1 (char 0)",
-    "Announcement screening: 601916 announcement: Expecting value: line 1 column 1 (char 0)",
-    "Announcement screening: 300249 announcement: Expecting value: line 1 column 1 (char 0)",
-    "Announcement screening: 300438 announcement: Expecting value: line 1 column 1 (char 0)",
-    "Announcement screening: 601668 announcement: Expecting value: line 1 column 1 (char 0)",
-    "Announcement screening: 002281 announcement: Expecting value: line 1 column 1 (char 0)",
-    "Announcement screening: 601117 announcement: Expecting value: line 1 column 1 (char 0)",
-    "Announcement screening: 002352 announcement: Expecting value: line 1 column 1 (char 0)",
-    "Announcement screening: 002081 announcement: Expecting value: line 1 column 1 (char 0)",
-    "Announcement screening: 002027 announcement: Expecting value: line 1 column 1 (char 0)"
+    "Stale pack: pack_trade_date=2026-12-15 < expected_trade_date=2026-12-16"
   ],
   "non_goals": [
     "量化形态观测与回测基准，非投资建议。",
@@ -8365,7 +8567,8 @@
         "reasons": [
           "流动性+市值规模因子靠前",
           "市值规模+低波稳健因子靠前"
-        ]
+        ],
+        "news_headline": "时代财经 安井食品（603345.SH）脱水研报：前三季度营收净利双位数增长，降费对冲托底利润，鱼糜提价传导效果待验证"
       },
       {
         "code": "000999",
@@ -8603,10 +8806,11 @@
   "ai_brief": {
     "mode": "rule_fallback",
     "model": null,
-    "headline": "盘面处于退潮阶段，上涨 38.5%（中位数 -0.37%），涨跌停 41/31（封板率 57.8%），跨策略共识 2 只",
+    "headline": "【旧包降级】盘面处于退潮阶段，上涨 38.5%（中位数 -0.37%），涨跌停 41/31（封板率 57.8%），跨策略共识 2 只",
     "regime_interpretation": "2026-12-15 全市场情绪处于「退潮」阶段：全市场上涨占比 38.5%、中位数 -0.37%，成交额 13605亿；非 ST 涨停 41 只 / 跌停 31 只，首板封板率 57.8%，连板最高 5 板，昨涨停今日均表现 +0.12%。",
     "consensus_and_ai_edge": "多策略共振标的前列：603345安井食品(3策略)、000999华润三九(2策略)；行业主要集中在 银行(10.6%)、汽车(6.4%)、食品(6.4%)。",
     "risk_warnings": [
+      "数据包滞后（包日期 2026-12-15 < 目标日 2026-12-16），盘面与形态仅供参考。",
       "已抽检 20 只核心候选，未触发减持/立案等负面关键词。",
       "短线承接偏弱（非 ST 跌停 31 只，封板率 57.8%），警惕高位接力退潮风险。"
     ],
@@ -8618,6 +8822,6 @@
     "disclaimer": "仅供量化研究与复盘观察，不构成投资建议。",
     "fallback_reason": "no_llm_configured"
   },
-  "im_card_markdown": "**AlphaSift A股盘后观察 (2026-12-15)**\n> 盘面 **退潮**｜上涨 38.5% · 中位 -0.37%｜涨跌停 41/31（封板 57.8%）｜最高 5板 · 昨涨停 +0.12% · 成交 13,605亿\n**⚠️ 公告排雷**：抽检 20 只（降级：603345 announcement: Expecting value: li）\n**策略概览**：规则 10 组共 47 只候选\n**多策略共识(2)**：603345 安井食品(3策略)、000999 华润三九(2策略)\n**盘后摘要**：盘面处于退潮阶段，上涨 38.5%（中位数 -0.37%），涨跌停 41/31（封板率 57.8%），跨策略共识 2 只\n**形态雷达**：红三兵回踩确认(1只·观察期：芭田股份)；底部倍量阳(8只·观察期·联合OOS+1.69%：晶丰明源、平煤股份)；红三兵(5只·观察期·逆风：华域汽车、浙江龙盛)\n**盘后要闻**：双成药业：获准受托生产注射用乙磷康替唑胺钠\n注：量化形态观测与回测基准，非投资建议。",
-  "im_card_chars": 468
+  "im_card_markdown": "**AlphaSift A股盘后观察 (2026-12-15)**\n> ⚠️ **旧包降级**：数据包日期 2026-12-15 落后于目标交易日 2026-12-16，仅供参考\n> 盘面 **退潮**｜上涨 38.5% · 中位 -0.37%｜涨跌停 41/31（封板 57.8%）｜最高 5板 · 昨涨停 +0.12% · 成交 13,605亿\n**✅ 公告排雷**：抽检 20 只暂未见减持/立案/监管等负面关键词\n**策略概览**：规则 10 组共 47 只候选\n**多策略共识(2)**：603345 安井食品(3策略)、000999 华润三九(2策略)\n**盘后摘要**：【旧包降级】盘面处于退潮阶段，上涨 38.5%（中位数 -0.37%），涨跌停 41/31（封板率 57.8%），跨策略共识 2 只\n**形态雷达**：红三兵回踩确认(1只·观察期：芭田股份)；底部倍量阳(8只·观察期·联合OOS+1.69%：晶丰明源、平煤股份)；红三兵(5只·观察期·逆风：华域汽车、浙江龙盛)\n**盘后要闻**：美媒：黄仁勋将亮相CES 2027 复职后拟重返全球科技展会舞台\n注：量化形态观测与回测基准，非投资建议。",
+  "im_card_chars": 512
 }
