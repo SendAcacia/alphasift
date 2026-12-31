@@ -2,7 +2,7 @@
 
 Every trading day after the close, a GitHub Action runs each built-in strategy with `--no-llm --save-run` and commits the saved run here. Picks are never edited afterwards; the git history is the timestamped record. Each pick is then measured at T+5 / T+10 / T+20 trading days against its market benchmark.
 
-**Dashboard:** https://alphasift.zhulinsen.tech/ · Code: [ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift) · Updated 2026-12-31T02:52:37+00:00 · 188 saved runs
+**Dashboard:** https://alphasift.zhulinsen.tech/ · Code: [ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift) · Updated 2026-12-31T18:04:53+00:00 · 201 saved runs
 
 > For research only, not investment advice. From 2026-11-21, entry uses `next_open` (explicitly tracking one-price limit-up untradable blocks); legacy pre-switch runs used signal-day `close`. Returns deduct round-trip costs, ignore dividends, and small samples are noisy.
 
@@ -10,27 +10,27 @@ Every trading day after the close, a GitHub Action runs each built-in strategy w
 
 | Market | Strategy | Runs | T+5 n | T+5 excess | T+5 beat | T+20 n | T+20 excess | T+20 beat |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| cn | 均衡多因子 | 11 | 30 | +0.98% | 50% | 0 | – | – |
-| cn | 蓝筹收益质量 | 11 | 30 | +2.13% | 80% | 0 | – | – |
-| cn | 资金热度 | 11 | 30 | -3.40% | 33% | 0 | – | – |
-| cn | 双低选股 | 11 | 30 | +1.98% | 70% | 0 | – | – |
-| cn | 低波质量 | 11 | 30 | +1.50% | 67% | 0 | – | – |
-| cn | 趋势质量 | 11 | 30 | -0.50% | 30% | 0 | – | – |
-| cn | 超跌反转 | 11 | 30 | -0.21% | 47% | 0 | – | – |
-| cn | 稳健价值 | 11 | 30 | +2.94% | 67% | 0 | – | – |
-| cn | 缩量回踩 | 11 | 30 | +0.52% | 50% | 0 | – | – |
-| cn | 放量突破 | 11 | 25 | +2.81% | 56% | 0 | – | – |
-| hk | 全球低估值 | 11 | 25 | +2.03% | 80% | 0 | – | – |
-| in | 全球低估值 | 11 | 30 | +0.60% | 57% | 0 | – | – |
-| jp | 全球低估值 | 12 | 30 | +2.80% | 80% | 0 | – | – |
-| kr | 全球低估值 | 11 | 25 | +2.96% | 68% | 0 | – | – |
-| tw | 全球低估值 | 11 | 25 | +2.93% | 84% | 0 | – | – |
+| cn | 均衡多因子 | 12 | 35 | +0.44% | 43% | 0 | – | – |
+| cn | 蓝筹收益质量 | 12 | 35 | +1.83% | 74% | 0 | – | – |
+| cn | 资金热度 | 12 | 35 | -3.43% | 29% | 0 | – | – |
+| cn | 双低选股 | 12 | 35 | +1.85% | 69% | 0 | – | – |
+| cn | 低波质量 | 12 | 35 | +1.10% | 60% | 0 | – | – |
+| cn | 趋势质量 | 12 | 35 | -0.55% | 31% | 0 | – | – |
+| cn | 超跌反转 | 12 | 35 | -1.08% | 46% | 0 | – | – |
+| cn | 稳健价值 | 12 | 35 | +2.54% | 63% | 0 | – | – |
+| cn | 缩量回踩 | 12 | 35 | +0.48% | 51% | 0 | – | – |
+| cn | 放量突破 | 12 | 30 | +1.83% | 53% | 0 | – | – |
+| hk | 全球低估值 | 12 | 30 | +2.40% | 83% | 0 | – | – |
+| in | 全球低估值 | 12 | 35 | +0.62% | 57% | 0 | – | – |
+| jp | 全球低估值 | 12 | 35 | +2.52% | 77% | 0 | – | – |
+| kr | 全球低估值 | 11 | 30 | +2.83% | 70% | 0 | – | – |
+| tw | 全球低估值 | 12 | 30 | +3.10% | 87% | 0 | – | – |
 | us | 全球低估值 | 11 | 30 | +0.32% | 57% | 0 | – | – |
 | us | US Momentum Quality | 11 | 30 | +0.14% | 50% | 0 | – | – |
 
 ## Latest session
 
-- **asia** finished 2026-12-30T17:56:51+00:00: 15/15 strategies ok
+- **asia** finished 2026-12-31T18:04:06+00:00: 13/13 strategies ok (2 skipped)
 - **us** finished 2026-12-31T02:52:17+00:00: 2/2 strategies ok
 
 Raw runs: [`data/runs/`](data/runs) · derived site data: [`site/`](site)
