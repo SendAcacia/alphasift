@@ -2,7 +2,7 @@
 
 Every trading day after the close, a GitHub Action runs each built-in strategy with `--no-llm --save-run` and commits the saved run here. Picks are never edited afterwards; the git history is the timestamped record. Each pick is then measured at T+5 / T+10 / T+20 trading days against its market benchmark.
 
-**Dashboard:** https://alphasift.zhulinsen.tech/ · Code: [ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift) · Updated 2027-01-01T02:57:10+00:00 · 203 saved runs
+**Dashboard:** https://alphasift.zhulinsen.tech/ · Code: [ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift) · Updated 2027-01-01T18:30:03+00:00 · 204 saved runs
 
 > For research only, not investment advice. From 2026-11-21, entry uses `next_open` (explicitly tracking one-price limit-up untradable blocks); legacy pre-switch runs used signal-day `close`. Returns deduct round-trip costs, ignore dividends, and small samples are noisy.
 
@@ -20,17 +20,17 @@ Every trading day after the close, a GitHub Action runs each built-in strategy w
 | cn | 稳健价值 | 12 | 35 | +2.54% | 63% | 0 | – | – |
 | cn | 缩量回踩 | 12 | 35 | +0.48% | 51% | 0 | – | – |
 | cn | 放量突破 | 12 | 30 | +1.83% | 53% | 0 | – | – |
-| hk | 全球低估值 | 12 | 30 | +2.40% | 83% | 0 | – | – |
-| in | 全球低估值 | 12 | 35 | +0.62% | 57% | 0 | – | – |
+| hk | 全球低估值 | 12 | 35 | +2.24% | 83% | 0 | – | – |
+| in | 全球低估值 | 13 | 40 | +0.53% | 57% | 0 | – | – |
 | jp | 全球低估值 | 12 | 35 | +2.52% | 77% | 0 | – | – |
 | kr | 全球低估值 | 11 | 30 | +2.83% | 70% | 0 | – | – |
-| tw | 全球低估值 | 12 | 30 | +3.10% | 87% | 0 | – | – |
+| tw | 全球低估值 | 12 | 35 | +2.55% | 83% | 0 | – | – |
 | us | 全球低估值 | 12 | 35 | +0.58% | 57% | 0 | – | – |
 | us | US Momentum Quality | 12 | 35 | +0.06% | 49% | 0 | – | – |
 
 ## Latest session
 
-- **asia** finished 2026-12-31T18:04:06+00:00: 13/13 strategies ok (2 skipped)
+- **asia** finished 2027-01-01T18:29:09+00:00: 1/1 strategies ok (14 skipped)
 - **us** finished 2027-01-01T02:56:50+00:00: 2/2 strategies ok
 
 Raw runs: [`data/runs/`](data/runs) · derived site data: [`site/`](site)
